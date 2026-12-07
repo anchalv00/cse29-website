@@ -29,7 +29,7 @@ Check out my favorite recipe!
 
 [Click here to see the recipe!](recipe.md)
 
-[More recipes]([URL](https://www.thepioneerwoman.com/food-cooking/meals-menus/g31954573/best-soup-recipes/?utm_source=google&utm_medium=cpc&utm_campaign=mgu_ga_pw_d_bm_prog_org_us_g31954573&gad_source=1&gad_campaignid=18377333923&gbraid=0AAAAABxutSr8eQ-QyHv_2TbkFXjScz9wf&gclid=Cj0KCQiAz9nYBhDbARIsAHKZyov6vByCqI3Pliiz-Myw9ehEhFefWeJ5fBv5UIg9ptnH0qSdvL1ls-caAoQQEALw_wcB))
+[More recipes](https://www.thepioneerwoman.com/food-cooking/meals-menus/g31954573/best-soup-recipes/?utm_source=google&utm_medium=cpc&utm_campaign=mgu_ga_pw_d_bm_prog_org_us_g31954573&gad_source=1&gad_campaignid=18377333923&gbraid=0AAAAABxutSr8eQ-QyHv_2TbkFXjScz9wf&gclid=Cj0KCQiAz9nYBhDbARIsAHKZyov6vByCqI3Pliiz-Myw9ehEhFefWeJ5fBv5UIg9ptnH0qSdvL1ls-caAoQQEALw_wcB)
 
 ---
 
